@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Email Spam Classifier</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="background-animation"></div>
+
+    <div class="container">
+
+        <div class="glass-card">
+
+            <h1>📧 Email Spam Classifier</h1>
+
+            <p class="subtitle">
+                AI Powered Spam Detection System
+            </p>
+
+            <textarea
+                id="message"
+                placeholder="Type or paste your message here..."
+            ></textarea>
+
+            <button onclick="predictSpam()">
+                Predict Message
+            </button>
+
+            <div id="loading">
+                Analyzing Message...
+            </div>
+
+            <div id="result-card">
+
+                <h2 id="prediction"></h2>
+
+                <p id="confidence"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
